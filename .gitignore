@@ -1,0 +1,31 @@
+# Generated files from yacc/bison
+*.tab.c
+*.tab.h
+lex.yy.c
+
+# Compiled executables
+*.exe
+*.o
+*.obj
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
